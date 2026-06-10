@@ -1,0 +1,8 @@
+{
+  "name": "Remix: AetherPath: AI Career Odyssey",
+  "description": "An AI-powered career roadmap generator and dashboard with interactive skill gap analysis, recruiter-friendly portfolio builder, mock interview simulator, and ATS resume optimizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
